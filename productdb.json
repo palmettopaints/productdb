@@ -1,3 +1,4 @@
+{
        "000050123018": { part: "XL 12301", name: "ADHESION PROMOTER GALLON", uom: "GL" },
       "000050123049": { part: "XL 12304", name: "ADHESION PROMOTOR QT", uom: "QT" },
       "000050300013": { part: "XL 30001", name: "BLACK 2K SEALER GALLON", uom: "GL" },
@@ -6282,4 +6283,5 @@
       "942236804284": { part: "CAS 102-8126", name: "SECONDARY FILTER FELT BAG", uom: "EA" },
       "942236804291": { part: "CAS 102-8200/QT", name: "AQUA KLEEN", uom: "QT" },
       "942236804307": { part: "CAS 102-8300/PT", name: "COAG KLEEN FLOCC. POWDER", uom: "PT" },
-      "99696095012": { part: "NOR 95012", name: "3" Multi-Air Cyclonic Hook and Loop Disc P400", uom: "PK" },
+      "99696095012": { part: "NOR 95012", name: "3" Multi-Air Cyclonic Hook and Loop Disc P400", uom: "PK" }
+      }
